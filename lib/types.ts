@@ -10,6 +10,12 @@ export type Product = {
   created_at: string;
 };
 
+export type Category = {
+  id: string;
+  name: string;
+  slug: string;
+};
+
 export type CartItem = {
   product: Product;
   quantity: number;
