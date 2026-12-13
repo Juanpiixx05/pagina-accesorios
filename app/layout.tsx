@@ -4,8 +4,8 @@ import { CartProvider } from "@/context/CartContext";
 import { Header } from "@/components/Header";
 
 export const metadata: Metadata = {
-  title: "Accesorios para celulares",
-  description: "Fundas, cargadores, auriculares y más.",
+  title: "TecnoBazar",
+  description: "Accesorios, artículos para el hogar y más.",
 };
 
 export default function RootLayout({
