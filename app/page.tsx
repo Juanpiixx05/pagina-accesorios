@@ -40,10 +40,10 @@ export default async function HomePage() {
       <section className="mb-8 rounded-3xl bg-slate-900 px-6 py-10 text-white sm:px-10">
         <p className="text-sm font-medium text-brand-100">Nueva colección</p>
         <h1 className="mt-2 max-w-xl text-3xl font-bold sm:text-4xl">
-          Accesorios que protegen y potencian tu celular
+          Accesorios, artículos para el hogar y más. Todo lo que necesitás para tu vida cotidiana, en un solo lugar.
         </h1>
         <p className="mt-3 max-w-lg text-slate-300">
-          Fundas, cargadores, auriculares y más. Envíos a todo el país.
+          Los mejores precios del mercado. Envíos a todo el país.
         </p>
       </section>
 
