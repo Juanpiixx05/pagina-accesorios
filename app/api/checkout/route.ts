@@ -44,8 +44,9 @@ export async function POST(request: Request) {
     });
 
     const total = preferenceItems.reduce(
-      (sum, item) => sum + item.unit_price * item.quantity,
-      0
+    (sum: number, item: { unit_price: number; quantity: number }) =>
+    sum + item.unit_price * item.quantity,
+    0
     );
 
     const { data: order, error: orderError } = await supabase
